@@ -60,36 +60,36 @@ const projects = [
     source: "https://github.com/jclong98/boids-vue",
     tags: ["Vite", "Vue 3"],
   },
-  {
-    title: "Todo React",
-    image: "/card-todo-react.png",
-    imageAlt: "Screenshot of the Todo React Application",
-    description:
-      "Solution to the Frontend Mentor Todo Challenge. A todo list made with Vite, React, usehooks-ts, react-sortablejs, and TypeScript. I made this to learn React. Saves todo items to local storage.",
-    url: "https://gleaming-alpaca-bd8b47.netlify.app/",
-    source: "https://github.com/jclong98/todo-react",
-    tags: ["Vite", "React", "TypeScript"],
-  },
-  {
-    title: "Todo Vue",
-    image: "/card-todo-vue.png",
-    imageAlt: "Screenshot of the Todo Vue Application",
-    description:
-      "Solution to the Frontend Mentor Todo Challenge. A todo list made with Vite, Vue 3, VueUse, VueDraggable, and TypeScript. I made this as a comparison to the Todo-React project. They behave exactly the same. Saves todo items to local storage.",
-    url: "https://dreamy-bavarois-f624c2.netlify.app/",
-    source: "https://github.com/jclong98/todo-vue",
-    tags: ["Vite", "Vue 3", "TypeScript"],
-  },
-  {
-    title: "Advice Generator App",
-    image: "/card-advice-generator.png",
-    imageAlt: "Screenshot of the Advice Generator Application",
-    description:
-      "Solution to the Frontend Mentor Advice Generator Application Challenge. A Simple one button application that makes a request to an external API. Made with Vite, React, and UnoCSS.",
-    url: "https://beautiful-kitsune-fe1c9f.netlify.app",
-    source: "https://github.com/Jclong98/Frontend-Mentor-Advice-App",
-    tags: ["Vite", "React", "UnoCSS", "TypeScript"],
-  },
+  // {
+  //   title: "Todo React",
+  //   image: "/card-todo-react.png",
+  //   imageAlt: "Screenshot of the Todo React Application",
+  //   description:
+  //     "Solution to the Frontend Mentor Todo Challenge. A todo list made with Vite, React, usehooks-ts, react-sortablejs, and TypeScript. I made this to learn React. Saves todo items to local storage.",
+  //   url: "https://gleaming-alpaca-bd8b47.netlify.app/",
+  //   source: "https://github.com/jclong98/todo-react",
+  //   tags: ["Vite", "React", "TypeScript"],
+  // },
+  // {
+  //   title: "Todo Vue",
+  //   image: "/card-todo-vue.png",
+  //   imageAlt: "Screenshot of the Todo Vue Application",
+  //   description:
+  //     "Solution to the Frontend Mentor Todo Challenge. A todo list made with Vite, Vue 3, VueUse, VueDraggable, and TypeScript. I made this as a comparison to the Todo-React project. They behave exactly the same. Saves todo items to local storage.",
+  //   url: "https://dreamy-bavarois-f624c2.netlify.app/",
+  //   source: "https://github.com/jclong98/todo-vue",
+  //   tags: ["Vite", "Vue 3", "TypeScript"],
+  // },
+  // {
+  //   title: "Advice Generator App",
+  //   image: "/card-advice-generator.png",
+  //   imageAlt: "Screenshot of the Advice Generator Application",
+  //   description:
+  //     "Solution to the Frontend Mentor Advice Generator Application Challenge. A Simple one button application that makes a request to an external API. Made with Vite, React, and UnoCSS.",
+  //   url: "https://beautiful-kitsune-fe1c9f.netlify.app",
+  //   source: "https://github.com/Jclong98/Frontend-Mentor-Advice-App",
+  //   tags: ["Vite", "React", "UnoCSS", "TypeScript"],
+  // },
 ];
 
 const uniqueTags = projects
